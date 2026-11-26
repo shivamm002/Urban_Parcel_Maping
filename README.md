@@ -136,13 +136,13 @@ server/                 Express backend
 
 ## Screenshots
 
-Add your own screenshots here before submitting or presenting the project. Hide personal information and credentials.
+<img width="1550" height="637" alt="image" src="https://github.com/user-attachments/assets/34fc5bf0-ca42-4336-91ed-705564b087b4" />
 
-| Screen | Screenshot |
-|---|---|
-| Dashboard | [Add screenshot] |
-| Project creation | [Add screenshot] |
-| Imagery upload and analysis | [Add screenshot] |
-| Parcel map | [Add screenshot] |
-| Validation and export | [Add screenshot] |
+<img width="1622" height="957" alt="image" src="https://github.com/user-attachments/assets/56b559fe-c279-4168-b347-441787f3d8ce" />
+<img width="1632" height="970" alt="image" src="https://github.com/user-attachments/assets/a2d9d494-850b-441b-91c8-0505d7d5b11e" />
+<img width="1617" height="961" alt="image" src="https://github.com/user-attachments/assets/232a75b7-3e6d-4304-b73f-fb44581e83fd" />
+<img width="1621" height="972" alt="image" src="https://github.com/user-attachments/assets/9fb99cb8-072e-43a0-a69c-e124a078cd3f" />
+
+
+
 
