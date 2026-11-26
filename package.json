@@ -1,0 +1,13 @@
+{
+  "name": "urban-parcel-mapper",
+  "version": "1.0.0",
+  "description": "Urban Planning Parcel Mapping - AI-Based Cadastral Feature Extraction",
+  "scripts": {
+    "install:all": "npm --prefix client install --include=dev && npm --prefix server install",
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install",
+    "start": "node server/server.js"
+  },
+  "keywords": ["gis", "cadastre", "parcel-mapping", "leaflet", "urban", "react", "express"],
+  "author": "krsneha11052002-dot",
+  "license": "MIT"
+}
