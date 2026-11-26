@@ -3,8 +3,6 @@
 **Course:** INT222 – Advanced Web Development  
 **Project:** CA-3 Project  
 **Project domain:** AI, geospatial technology, web development, and drone imagery  
-**Student:** [Your name]  
-**Registration number:** [Your registration number]  
 **GitHub repository:** https://github.com/shivamm002/Urban_Parcel_Maping
 
 ## Project overview
